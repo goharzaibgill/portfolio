@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harmony Village Restaurant - Elegant Dining Experience">
+    <title>Harmony Village Restaurant</title>
+    <!-- Google Fonts: Poppins for headings, Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Harmony <span>Village</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reservation" class="btn-outline">Book a Table</a></li>
+            </ul>
+            <div class="navbar-icons" style="display: flex; align-items: center;">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in">Experience A Taste of <span>Elegance</span></h1>
+            <p class="fade-in delay-1">Discover the finest culinary delights at Harmony Village, where traditional flavors meet modern gastronomy.</p>
+            <div class="hero-btns fade-in delay-2">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Order Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container about-container">
+            <div class="about-image slide-up">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Restaurant Interior">
+            </div>
+            <div class="about-text slide-up delay-1">
+                <h4 class="section-subtitle">Our Story</h4>
+                <h2 class="section-title">A Symphony of  Flavors Every Single Day</h2>
+                <p>Founded on a passion for exceptional food and warm hospitality, Harmony Village Restaurant brings together the freshest local ingredients and master culinary techniques.</p>
+                <p>Our mission is to create unforgettable dining experiences that celebrate the joy of sharing great food with family and friends. Come taste the magic in every bite.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <span>Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <span>Signature Dishes</span>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <span>Fresh Ingredients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section-padding bg-light" id="menu">
+        <div class="container">
+            <div class="section-header text-center slide-up">
+                <h4 class="section-subtitle">Discover</h4>
+                <h2 class="section-title">Our Exquisite Menu</h2>
+            </div>
+            
+            <div class="menu-categories fade-in">
+                <button class="category-btn active">All</button>
+                <button class="category-btn">Starters</button>
+                <button class="category-btn">Main Course</button>
+                <button class="category-btn">Fast Food</button>
+                <button class="category-btn">Drinks</button>
+                <button class="category-btn">Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gourmet Dish">
+                        <div class="price-tag">$24.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Truffle Pasta</h3>
+                        <p>Homemade fettuccine with creamy black truffle sauce and parmesan.</p>
+                        <div class="menu-action">
+                            <span class="category">Main Course</span>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="menu-card fade-in delay-1">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1544025162-8314115bbf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Steak">
+                        <div class="price-tag">$38.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Prime Rib Steak</h3>
+                        <p>Grilled to perfection, served with garlic mash and seasonal greens.</p>
+                        <div class="menu-action">
+                            <span class="category">Main Course</span>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="menu-card fade-in delay-2">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1550461716-bf5ce5969055?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Burger">
+                        <div class="price-tag">$16.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Harmony Burger</h3>
+                        <p>Double beef patty, cheddar, signature sauce, and crispy fries.</p>
+                        <div class="menu-action">
+                            <span class="category">Fast Food</span>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 4 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Salad">
+                        <div class="price-tag">$12.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Caesar Salad</h3>
+                        <p>Crispy romaine lettuce, parmesan shavings, and house dressing.</p>
+                        <div class="menu-action">
+                            <span class="category">Starters</span>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 5 -->
+                <div class="menu-card fade-in delay-1">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c8a9e9cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dessert">
+                        <div class="price-tag">$10.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chocolate Lava Cake</h3>
+                        <p>Warm molten center served with Madagascar vanilla ice cream.</p>
+                        <div class="menu-action">
+                            <span class="category">Desserts</span>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 6 -->
+                <div class="menu-card fade-in delay-2">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Drink">
+                        <div class="price-tag">$8.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Sunset Mocktail</h3>
+                        <p>Refreshing blend of tropical juices and sparkling water.</p>
+                        <div class="menu-action">
+                            <span class="category">Drinks</span>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline" style="color: var(--primary-color); border-color: var(--primary-color);">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container text-center slide-up">
+            <h4 class="section-subtitle">Visuals</h4>
+            <h2 class="section-title">Our Food Gallery</h2>
+        </div>
+        <div class="gallery-grid fade-in">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 1">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 2">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 3">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item row-span-2">
+                <img src="https://images.unsplash.com/photo-1495474472201-4402425cb067?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 4">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 5">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 6">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation bg-light" id="reservation">
+        <div class="reservation-container">
+            <div class="reservation-img slide-up">
+                <!-- Image side -->
+            </div>
+            <div class="reservation-form-container slide-up delay-1">
+                <h4 class="section-subtitle">Book A Table</h4>
+                <h2 class="section-title">Make a Reservation</h2>
+                <p>Reserve your table online to guarantee your incredible dining experience.</p>
+                
+                <form id="bookingForm" class="form-wrapper">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group row">
+                        <select id="guests" required>
+                            <option value="">Guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5+">5+ People</option>
+                        </select>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="3" placeholder="Special Requests (Optional)"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container text-center slide-up">
+            <h4 class="section-subtitle">Reviews</h4>
+            <h2 class="section-title">What Our Guests Say</h2>
+        </div>
+        <div class="container testimonials-grid fade-in">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"Absolutely breathtaking! The atmosphere is elegant yet cozy, and the Truffle Pasta was simply out of this world. Highly recommend!"</p>
+                <div class="customer-info">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+                    <div>
+                        <h4>Sarah Jenkins</h4>
+                        <span>Food Critic</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"We celebrated our anniversary here. The staff made us feel incredibly special, and the steaks were cooked to sheer perfection."</p>
+                <div class="customer-info">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+                    <div>
+                        <h4>David Thompson</h4>
+                        <span>Local Guide</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="review-text">"A hidden gem! The attention to detail in presentation and the harmony of flavors truly lives up to its name. Will return soon."</p>
+                <div class="customer-info">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer">
+                    <div>
+                        <h4>Emily Chen</h4>
+                        <span>Regular Guest</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container text-center slide-up">
+            <h4 class="section-subtitle">Find Us</h4>
+            <h2 class="section-title">Visit Our Restaurant</h2>
+        </div>
+        <div class="container fade-in map-wrapper">
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.25280996195!2d-74.14448744570081!3d40.69763123337953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top slide-up">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">Harmony <span>Village</span></a>
+                <p>Your premium destination for fine dining, blending passion, flavor, and elegance into every meal.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#reservation">Book Table</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Harmony Street, Culinary City, NY 10012</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> hello@harmonyvillage.com</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <ul class="hours">
+                    <li><span>Mon - Fri:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Saturday:</span> 10:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Harmony Village Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/15551234567" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" title="Go to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
